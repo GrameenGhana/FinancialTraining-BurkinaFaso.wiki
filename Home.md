@@ -117,20 +117,20 @@ Download and install DriveSync from the Google PlayStore:
 ![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586703621.png?raw=true)
 
 
-10. 7. After clicking the FFH folder in Drive, click on the **SELECT** button 
+10. After clicking the FFH folder in Drive, click on the **SELECT** button 
 
 
-![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_14986733082.png?raw=true)
+![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586733082.png?raw=true)
 
 
 
 11. Change the **Sync method** field to **Download only** and click on save
 
 
-![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586749935png?raw=true)
+![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586749935.png?raw=true)
 
 
 12. All set! Drive sync will automatically start syncing the content from Google Drive to device and anytime there's an update in Drive. Internet connection is required! 
 
 
-![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586766802png?raw=true)
+![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/screener_1498586766802.png?raw=true)
