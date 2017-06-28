@@ -1,6 +1,6 @@
 # Welcome to the FinancialTraining-Burkina Faso wiki!
 
-This contains the code base for the FFH Financial Training app in the different Local languages in Benin!
+This contains the code base for the FFH Financial Training app in the different Local languages in BurkinaFaso!
 
 Currently included languages are;
 1. Moore
