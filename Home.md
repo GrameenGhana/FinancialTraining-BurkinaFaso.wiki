@@ -29,14 +29,14 @@ For each of the languages, the video files are located in their respective folde
 
 
 
-###Folder structure as seen in Google Drive
+### Folder structure as seen in Google Drive
 
 ![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/imagecapture1.png?raw=true)
 
 ![](https://github.com/GrameenGhana/FinancialTraining-BurkinaFaso/blob/master/images/imagecapture2.png?raw=true)
 
 
-###1. Copying video files to the phone memory or sdcard
+### 1. Copying video files to the phone memory or sdcard
 
 Just as seen in Google Drive, the folder structure remains the same for the phone memory ie;
 
@@ -45,7 +45,7 @@ Just as seen in Google Drive, the folder structure remains the same for the phon
 Videos can be copied to these locations and will automatically be be loaded in the app when the **"Load video files from sdcard"** switch is toggled.
 
 
-###2. Loading videos from Google drive
+### 2. Loading videos from Google drive
 
 
 
