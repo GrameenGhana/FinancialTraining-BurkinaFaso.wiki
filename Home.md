@@ -10,6 +10,9 @@ Currently included languages are;
 
 ### All audio an Video content are contained in the app but video content can be managed by adding files in the phone memory or sdcard and toggling the **"Load video files from sdcard"** switch in the main activity's options menu.
 
+![](FinancialTraining-BurkinaFaso/images/screener_1498589785273.png)
+
+
 
 
 
